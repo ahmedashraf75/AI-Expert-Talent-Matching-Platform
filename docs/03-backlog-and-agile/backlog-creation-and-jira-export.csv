@@ -1,0 +1,23 @@
+Issue Type,Issue Key,Summary,Epic Link,Story Points,Priority,MoSCoW,RICE Score,Sprint,Status,Dependencies
+Epic,TMATCH-E1,AI Resume Screening & Structured Taxonomy,,13,Highest,Must Have,11.40,Sprint 1-2,Done,
+Story,TMATCH-101,OpenAI API structured PDF/DOCX resume parser to PostgreSQL,TMATCH-E1,5,Highest,Must Have,11.40,Sprint 1,Done,
+Story,TMATCH-102,Domain taxonomy mapper (Law Medicine Finance SWE sub-specialties),TMATCH-E1,5,Highest,Must Have,11.40,Sprint 1,Done,TMATCH-101
+Story,TMATCH-103,Candidate 90-second pre-filled profile confirmation screen,TMATCH-E1,3,High,Must Have,10.20,Sprint 2,Done,TMATCH-101
+Epic,TMATCH-E2,Automated Candidate Ranking & Recruiter Dashboard,,18,Highest,Must Have,9.00,Sprint 2-3,Done,TMATCH-E1
+Story,TMATCH-110,Automated candidate ranking scorer with top-3 evidence snippets,TMATCH-E2,5,Highest,Must Have,9.00,Sprint 2,Done,TMATCH-102
+Story,TMATCH-111,Recruiter Dashboard shortlist table & constraint filters (Figma),TMATCH-E2,8,Highest,Must Have,7.13,Sprint 2,Done,TMATCH-110
+Story,TMATCH-112,1-click transparent project invite cards & Mixpanel tracking,TMATCH-E2,5,High,Must Have,7.13,Sprint 3,Done,TMATCH-111
+Epic,TMATCH-E3,Python + pgvector Matching Algorithm,,16,Highest,Must Have,6.38,Sprint 3-4,Done,TMATCH-E1
+Story,TMATCH-107,Hybrid semantic pgvector + hard constraint Python matching engine,TMATCH-E3,8,Highest,Must Have,6.38,Sprint 3,Done,TMATCH-102
+Story,TMATCH-108,Structured project requisition intake parser for AI Project Leads,TMATCH-E3,5,High,Must Have,6.38,Sprint 4,Done,TMATCH-107
+Story,TMATCH-109,Recruiter feedback thumb-up/down re-ranking calibration log,TMATCH-E3,3,Medium,Should Have,5.10,Sprint 4,Done,TMATCH-107
+Epic,TMATCH-E4,Async Expert Skill Verification,,16,High,Must Have,4.86,Sprint 4-5,Done,TMATCH-E1
+Story,TMATCH-104,Async 15-min domain case assessment & license upload flow,TMATCH-E4,8,High,Must Have,4.86,Sprint 4,Done,TMATCH-103
+Story,TMATCH-105,OpenAI rubric pre-grader & auto-verify threshold workflow,TMATCH-E4,5,High,Must Have,4.86,Sprint 5,Done,TMATCH-104
+Story,TMATCH-106,Credential expiration & manual escalation review queue,TMATCH-E4,3,Medium,Should Have,3.90,Sprint 5,Done,TMATCH-105
+Epic,TMATCH-E5,Project Allocation Engine & Performance Analytics,,18,High,Should Have,4.00,Sprint 5-6,Done,TMATCH-E3
+Story,TMATCH-115,Cohort seat tracker, weekly hour cap & 24h auto-backfill engine,TMATCH-E5,8,High,Should Have,4.00,Sprint 5,Done,TMATCH-112
+Story,TMATCH-116,Client Project Lead self-serve cohort fill-rate status portal,TMATCH-E5,5,Medium,Should Have,3.80,Sprint 6,Done,TMATCH-115
+Story,TMATCH-118,Expert Performance Analytics pipeline (IAA rework on-time -> Power BI),TMATCH-E5,5,High,Should Have,3.97,Sprint 6,Done,TMATCH-115
+Story,TMATCH-119,Feed rolling expert quality index back into Matching Algorithm weights,TMATCH-E5,5,High,Should Have,3.97,Sprint 6,Done,TMATCH-118
+Story,TMATCH-120,Mixpanel funnel & Power BI executive KPI workbook deployment,TMATCH-E5,3,High,Must Have,6.00,Sprint 6,Done,TMATCH-112
